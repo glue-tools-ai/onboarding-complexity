@@ -10,7 +10,7 @@ setup(
     description="Estimate developer onboarding time from repository structure",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/glue-ai/onboarding-complexity",
+    url="https://github.com/glue-tools-ai/onboarding-complexity",
     packages=find_packages(),
     classifiers=[
         "Programming Language :: Python :: 3",

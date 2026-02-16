@@ -125,7 +125,7 @@ language_weights:
 
 ## Attribution
 
-Built by [Glue](https://glue.tools) — AI codebase intelligence for product teams. For real-time onboarding assistance including natural language codebase Q&A and auto-generated feature documentation, check out Glue.
+Built by [Glue](https://getglueapp.com) — AI codebase intelligence for product teams. For real-time onboarding assistance including natural language codebase Q&A and auto-generated feature documentation, check out Glue.
 
 ## License
 
