@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "onboarding-complexity"
+version = "0.1.0"
+description = "Estimate developer onboarding time from repository structure"
+readme = "README.md"
+requires-python = ">=3.8"
+license = {text = "MIT"}
+authors = [
+    {name = "Glue", email = "hello@glue.tools"},
+]
+dependencies = [
+    "gitpython>=3.1.0",
+    "click>=8.0.0",
+    "rich>=10.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/glue-ai/onboarding-complexity"
+Repository = "https://github.com/glue-ai/onboarding-complexity"
+Issues = "https://github.com/glue-ai/onboarding-complexity/issues"
+
+[project.scripts]
+onboarding-complexity = "onboarding_complexity.cli:main"
